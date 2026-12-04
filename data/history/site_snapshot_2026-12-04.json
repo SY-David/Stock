@@ -1,0 +1,256 @@
+{
+  "schema_version": 2,
+  "generated_at": "2026-12-04T16:05:42",
+  "candidate_symbols": [
+    "6213",
+    "3037",
+    "2355",
+    "2383",
+    "8996",
+    "2308",
+    "2301",
+    "1303",
+    "2603",
+    "3167"
+  ],
+  "evaluations": {
+    "0050": {
+      "symbol": "0050",
+      "symbol_name": "元大台灣50",
+      "score": 58,
+      "tomorrow_score": 61,
+      "tomorrow_light": "黃燈"
+    },
+    "2344": {
+      "symbol": "2344",
+      "symbol_name": "華邦電",
+      "score": 50,
+      "tomorrow_score": 47,
+      "tomorrow_light": "紅燈"
+    },
+    "6213": {
+      "symbol": "6213",
+      "symbol_name": "聯茂",
+      "score": 63,
+      "tomorrow_score": 60,
+      "tomorrow_light": "黃燈"
+    },
+    "3037": {
+      "symbol": "3037",
+      "symbol_name": "欣興",
+      "score": 29,
+      "tomorrow_score": 35,
+      "tomorrow_light": "紅燈"
+    },
+    "2355": {
+      "symbol": "2355",
+      "symbol_name": "敬鵬",
+      "score": 70,
+      "tomorrow_score": 69,
+      "tomorrow_light": "綠燈"
+    },
+    "2383": {
+      "symbol": "2383",
+      "symbol_name": "台光電",
+      "score": 60,
+      "tomorrow_score": 61,
+      "tomorrow_light": "黃燈"
+    },
+    "2308": {
+      "symbol": "2308",
+      "symbol_name": "台達電",
+      "score": 59,
+      "tomorrow_score": 52,
+      "tomorrow_light": "紅燈"
+    },
+    "2301": {
+      "symbol": "2301",
+      "symbol_name": "光寶科",
+      "score": 59,
+      "tomorrow_score": 56,
+      "tomorrow_light": "黃燈"
+    },
+    "1303": {
+      "symbol": "1303",
+      "symbol_name": "南亞",
+      "score": 77,
+      "tomorrow_score": 74,
+      "tomorrow_light": "黃燈"
+    },
+    "2603": {
+      "symbol": "2603",
+      "symbol_name": "長榮",
+      "score": 70,
+      "tomorrow_score": 67,
+      "tomorrow_light": "黃燈"
+    }
+  },
+  "recommendations": [
+    {
+      "symbol": "2355",
+      "symbol_name": "敬鵬",
+      "score": 70,
+      "tomorrow_score": 69,
+      "tomorrow_light": "綠燈",
+      "action": "列入優先觀察",
+      "recommendation_reason": "收盤 73.60 站上 MA20 60.27；夜間沒有明顯利空"
+    },
+    {
+      "symbol": "1303",
+      "symbol_name": "南亞",
+      "score": 77,
+      "tomorrow_score": 74,
+      "tomorrow_light": "黃燈",
+      "action": "可持有或拉回續看",
+      "recommendation_reason": "收盤 263.00 站上 MA20 259.50；但夜間消息有雜訊，追價要保守"
+    }
+  ],
+  "nightly_market": {
+    "market_bias": "偏空"
+  },
+  "raw_data": {
+    "0050": {
+      "prices": [
+        {
+          "date": "2026-12-04",
+          "open": 99.75,
+          "high": 99.85,
+          "low": 96.4,
+          "close": 96.4,
+          "volume": 100787564,
+          "turnover": 162937
+        }
+      ]
+    },
+    "2344": {
+      "prices": [
+        {
+          "date": "2026-12-04",
+          "open": 124.0,
+          "high": 125.0,
+          "low": 115.0,
+          "close": 118.0,
+          "volume": 63681334,
+          "turnover": 40421
+        }
+      ]
+    },
+    "6213": {
+      "prices": [
+        {
+          "date": "2026-12-04",
+          "open": 606.0,
+          "high": 623.0,
+          "low": 585.0,
+          "close": 586.0,
+          "volume": 50162416,
+          "turnover": 48951
+        }
+      ]
+    },
+    "3037": {
+      "prices": [
+        {
+          "date": "2026-11-30",
+          "open": 710.0,
+          "high": 710.0,
+          "low": 684.0,
+          "close": 710.0,
+          "volume": 26791545,
+          "turnover": 22402
+        }
+      ]
+    },
+    "2355": {
+      "prices": [
+        {
+          "date": "2026-12-04",
+          "open": 76.7,
+          "high": 77.9,
+          "low": 73.0,
+          "close": 73.6,
+          "volume": 113095495,
+          "turnover": 66339
+        }
+      ]
+    },
+    "2383": {
+      "prices": [
+        {
+          "date": "2026-12-04",
+          "open": 4790.0,
+          "high": 4815.0,
+          "low": 4455.0,
+          "close": 4470.0,
+          "volume": 6585987,
+          "turnover": 28568
+        }
+      ]
+    },
+    "2308": {
+      "prices": [
+        {
+          "date": "2026-12-04",
+          "open": 1300.0,
+          "high": 1305.0,
+          "low": 1190.0,
+          "close": 1200.0,
+          "volume": 25816341,
+          "turnover": 49622
+        }
+      ]
+    },
+    "2301": {
+      "prices": [
+        {
+          "date": "2026-12-04",
+          "open": 230.0,
+          "high": 233.5,
+          "low": 217.5,
+          "close": 218.0,
+          "volume": 21324694,
+          "turnover": 22500
+        }
+      ]
+    },
+    "1303": {
+      "prices": [
+        {
+          "date": "2026-12-04",
+          "open": 278.0,
+          "high": 279.5,
+          "low": 262.5,
+          "close": 263.0,
+          "volume": 78298342,
+          "turnover": 99424
+        }
+      ]
+    },
+    "2603": {
+      "prices": [
+        {
+          "date": "2026-11-30",
+          "open": 249.0,
+          "high": 254.5,
+          "low": 248.0,
+          "close": 254.5,
+          "volume": 39518097,
+          "turnover": 14892
+        }
+      ]
+    },
+    "1802": {
+      "prices": [
+        {
+          "date": "2026-12-04",
+          "open": 69.3,
+          "high": 70.2,
+          "low": 65.7,
+          "close": 66.2,
+          "volume": 168454387,
+          "turnover": 102296
+        }
+      ]
+    }
+  }
+}
