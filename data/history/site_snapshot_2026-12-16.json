@@ -1,0 +1,290 @@
+{
+  "schema_version": 2,
+  "generated_at": "2026-12-16T03:03:45",
+  "candidate_symbols": [
+    "2471",
+    "6416",
+    "6614",
+    "2374",
+    "3149",
+    "8033",
+    "6285",
+    "1795",
+    "2327",
+    "4916"
+  ],
+  "evaluations": {
+    "0050": {
+      "symbol": "0050",
+      "symbol_name": "元大台灣50",
+      "score": 35,
+      "tomorrow_score": 36,
+      "tomorrow_light": "紅燈"
+    },
+    "2344": {
+      "symbol": "2344",
+      "symbol_name": "華邦電",
+      "score": 34,
+      "tomorrow_score": 35,
+      "tomorrow_light": "紅燈"
+    },
+    "2471": {
+      "symbol": "2471",
+      "symbol_name": "資通",
+      "score": 63,
+      "tomorrow_score": 60,
+      "tomorrow_light": "黃燈"
+    },
+    "6416": {
+      "symbol": "6416",
+      "symbol_name": "瑞祺電通",
+      "score": 70,
+      "tomorrow_score": 67,
+      "tomorrow_light": "黃燈"
+    },
+    "6614": {
+      "symbol": "6614",
+      "symbol_name": "資拓宏宇",
+      "score": 62,
+      "tomorrow_score": 63,
+      "tomorrow_light": "黃燈"
+    },
+    "2374": {
+      "symbol": "2374",
+      "symbol_name": "佳能",
+      "score": 57,
+      "tomorrow_score": 62,
+      "tomorrow_light": "黃燈"
+    },
+    "3149": {
+      "symbol": "3149",
+      "symbol_name": "正達",
+      "score": 60,
+      "tomorrow_score": 61,
+      "tomorrow_light": "黃燈"
+    },
+    "8033": {
+      "symbol": "8033",
+      "symbol_name": "雷虎",
+      "score": 52,
+      "tomorrow_score": 57,
+      "tomorrow_light": "黃燈"
+    },
+    "6285": {
+      "symbol": "6285",
+      "symbol_name": "啟碁",
+      "score": 56,
+      "tomorrow_score": 63,
+      "tomorrow_light": "黃燈"
+    },
+    "1795": {
+      "symbol": "1795",
+      "symbol_name": "美時",
+      "score": 70,
+      "tomorrow_score": 62,
+      "tomorrow_light": "紅燈"
+    },
+    "2327": {
+      "symbol": "2327",
+      "symbol_name": "國巨*",
+      "score": 32,
+      "tomorrow_score": 39,
+      "tomorrow_light": "紅燈"
+    },
+    "4916": {
+      "symbol": "4916",
+      "symbol_name": "事欣科",
+      "score": 64,
+      "tomorrow_score": 61,
+      "tomorrow_light": "黃燈"
+    }
+  },
+  "recommendations": [],
+  "nightly_market": {
+    "market_bias": "偏空"
+  },
+  "raw_data": {
+    "0050": {
+      "prices": [
+        {
+          "date": "2026-12-15",
+          "open": 86.0,
+          "high": 86.05,
+          "low": 84.65,
+          "close": 85.0,
+          "volume": 210794141,
+          "turnover": 365134
+        }
+      ]
+    },
+    "2344": {
+      "prices": [
+        {
+          "date": "2026-12-15",
+          "open": 94.7,
+          "high": 98.1,
+          "low": 91.8,
+          "close": 93.5,
+          "volume": 47303707,
+          "turnover": 30557
+        }
+      ]
+    },
+    "2471": {
+      "prices": [
+        {
+          "date": "2026-12-15",
+          "open": 91.9,
+          "high": 91.9,
+          "low": 85.2,
+          "close": 91.9,
+          "volume": 27873070,
+          "turnover": 16346
+        }
+      ]
+    },
+    "6416": {
+      "prices": [
+        {
+          "date": "2026-12-15",
+          "open": 132.0,
+          "high": 146.0,
+          "low": 128.0,
+          "close": 146.0,
+          "volume": 15230565,
+          "turnover": 11712
+        }
+      ]
+    },
+    "6614": {
+      "prices": [
+        {
+          "date": "2026-12-15",
+          "open": 64.5,
+          "high": 67.5,
+          "low": 62.3,
+          "close": 67.5,
+          "volume": 17536762,
+          "turnover": 11036
+        }
+      ]
+    },
+    "2374": {
+      "prices": [
+        {
+          "date": "2026-12-15",
+          "open": 49.75,
+          "high": 54.7,
+          "low": 49.5,
+          "close": 54.7,
+          "volume": 17163216,
+          "turnover": 12839
+        }
+      ]
+    },
+    "3149": {
+      "prices": [
+        {
+          "date": "2026-12-15",
+          "open": 61.2,
+          "high": 64.6,
+          "low": 59.3,
+          "close": 64.6,
+          "volume": 13937546,
+          "turnover": 9475
+        }
+      ]
+    },
+    "8033": {
+      "prices": [
+        {
+          "date": "2026-12-15",
+          "open": 120.0,
+          "high": 127.5,
+          "low": 120.0,
+          "close": 127.5,
+          "volume": 2817652,
+          "turnover": 2503
+        }
+      ]
+    },
+    "6285": {
+      "prices": [
+        {
+          "date": "2026-12-15",
+          "open": 203.0,
+          "high": 215.0,
+          "low": 196.5,
+          "close": 211.5,
+          "volume": 23458976,
+          "turnover": 25447
+        }
+      ]
+    },
+    "1795": {
+      "prices": [
+        {
+          "date": "2026-12-15",
+          "open": 137.5,
+          "high": 149.0,
+          "low": 135.0,
+          "close": 140.0,
+          "volume": 10550133,
+          "turnover": 10967
+        }
+      ]
+    },
+    "2327": {
+      "prices": [
+        {
+          "date": "2026-12-15",
+          "open": 326.5,
+          "high": 334.0,
+          "low": 317.0,
+          "close": 330.0,
+          "volume": 33772469,
+          "turnover": 33969
+        }
+      ]
+    },
+    "4916": {
+      "prices": [
+        {
+          "date": "2026-12-15",
+          "open": 101.0,
+          "high": 109.5,
+          "low": 100.5,
+          "close": 107.0,
+          "volume": 28667947,
+          "turnover": 20365
+        }
+      ]
+    },
+    "2464": {
+      "prices": [
+        {
+          "date": "2026-12-15",
+          "open": 155.5,
+          "high": 166.5,
+          "low": 148.5,
+          "close": 155.0,
+          "volume": 22295403,
+          "turnover": 17995
+        }
+      ]
+    },
+    "2610": {
+      "prices": [
+        {
+          "date": "2026-12-15",
+          "open": 21.8,
+          "high": 21.9,
+          "low": 21.0,
+          "close": 21.5,
+          "volume": 34996853,
+          "turnover": 11531
+        }
+      ]
+    }
+  }
+}
