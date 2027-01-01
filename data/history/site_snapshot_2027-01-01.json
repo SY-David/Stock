@@ -1,0 +1,305 @@
+{
+  "schema_version": 2,
+  "generated_at": "2027-01-01T15:57:09",
+  "candidate_symbols": [
+    "6214",
+    "2464",
+    "3014",
+    "2480",
+    "2345",
+    "4540",
+    "7765",
+    "3596",
+    "2471",
+    "6285"
+  ],
+  "evaluations": {
+    "0050": {
+      "symbol": "0050",
+      "symbol_name": "元大台灣50",
+      "score": 53,
+      "tomorrow_score": 54,
+      "tomorrow_light": "黃燈"
+    },
+    "2344": {
+      "symbol": "2344",
+      "symbol_name": "華邦電",
+      "score": 31,
+      "tomorrow_score": 30,
+      "tomorrow_light": "紅燈"
+    },
+    "6214": {
+      "symbol": "6214",
+      "symbol_name": "精誠",
+      "score": 63,
+      "tomorrow_score": 62,
+      "tomorrow_light": "黃燈"
+    },
+    "2464": {
+      "symbol": "2464",
+      "symbol_name": "盟立",
+      "score": 75,
+      "tomorrow_score": 82,
+      "tomorrow_light": "綠燈"
+    },
+    "3014": {
+      "symbol": "3014",
+      "symbol_name": "聯陽",
+      "score": 67,
+      "tomorrow_score": 62,
+      "tomorrow_light": "黃燈"
+    },
+    "2480": {
+      "symbol": "2480",
+      "symbol_name": "敦陽科",
+      "score": 84,
+      "tomorrow_score": 83,
+      "tomorrow_light": "綠燈"
+    },
+    "2345": {
+      "symbol": "2345",
+      "symbol_name": "智邦",
+      "score": 56,
+      "tomorrow_score": 56,
+      "tomorrow_light": "黃燈"
+    },
+    "4540": {
+      "symbol": "4540",
+      "symbol_name": "全球傳動",
+      "score": 84,
+      "tomorrow_score": 85,
+      "tomorrow_light": "綠燈"
+    },
+    "7765": {
+      "symbol": "7765",
+      "symbol_name": "中華資安",
+      "score": 77,
+      "tomorrow_score": 76,
+      "tomorrow_light": "綠燈"
+    },
+    "3596": {
+      "symbol": "3596",
+      "symbol_name": "智易",
+      "score": 77,
+      "tomorrow_score": 76,
+      "tomorrow_light": "綠燈"
+    },
+    "2471": {
+      "symbol": "2471",
+      "symbol_name": "資通",
+      "score": 77,
+      "tomorrow_score": 76,
+      "tomorrow_light": "綠燈"
+    },
+    "6285": {
+      "symbol": "6285",
+      "symbol_name": "啟碁",
+      "score": 77,
+      "tomorrow_score": 80,
+      "tomorrow_light": "綠燈"
+    }
+  },
+  "recommendations": [
+    {
+      "symbol": "4540",
+      "symbol_name": "全球傳動",
+      "score": 84,
+      "tomorrow_score": 85,
+      "tomorrow_light": "綠燈",
+      "action": "可持有或拉回續看",
+      "recommendation_reason": "收盤 81.10 站上 MA20 61.04；利多：訂單"
+    },
+    {
+      "symbol": "2480",
+      "symbol_name": "敦陽科",
+      "score": 84,
+      "tomorrow_score": 83,
+      "tomorrow_light": "綠燈",
+      "action": "可持有或拉回續看",
+      "recommendation_reason": "收盤 255.50 站上 MA20 200.28；夜間沒有明顯利空"
+    },
+    {
+      "symbol": "6285",
+      "symbol_name": "啟碁",
+      "score": 77,
+      "tomorrow_score": 80,
+      "tomorrow_light": "綠燈",
+      "action": "可持有或拉回續看",
+      "recommendation_reason": "收盤 288.00 站上 MA20 239.68；利多：成長；利多：訂單"
+    }
+  ],
+  "nightly_market": {
+    "market_bias": "偏空"
+  },
+  "raw_data": {
+    "0050": {
+      "prices": [
+        {
+          "date": "2026-12-31",
+          "open": 90.3,
+          "high": 91.35,
+          "low": 89.95,
+          "close": 90.9,
+          "volume": 55569696,
+          "turnover": 56799
+        }
+      ]
+    },
+    "2344": {
+      "prices": [
+        {
+          "date": "2026-12-31",
+          "open": 99.1,
+          "high": 101.0,
+          "low": 98.0,
+          "close": 98.0,
+          "volume": 41090524,
+          "turnover": 27096
+        }
+      ]
+    },
+    "6214": {
+      "prices": [
+        {
+          "date": "2026-12-31",
+          "open": 240.0,
+          "high": 260.5,
+          "low": 238.0,
+          "close": 259.0,
+          "volume": 9367202,
+          "turnover": 12530
+        }
+      ]
+    },
+    "2464": {
+      "prices": [
+        {
+          "date": "2026-12-31",
+          "open": 200.0,
+          "high": 223.5,
+          "low": 198.5,
+          "close": 207.5,
+          "volume": 59490620,
+          "turnover": 53220
+        }
+      ]
+    },
+    "3014": {
+      "prices": [
+        {
+          "date": "2026-12-31",
+          "open": 149.0,
+          "high": 162.0,
+          "low": 145.0,
+          "close": 158.5,
+          "volume": 23161321,
+          "turnover": 18311
+        }
+      ]
+    },
+    "2480": {
+      "prices": [
+        {
+          "date": "2026-12-31",
+          "open": 237.0,
+          "high": 255.5,
+          "low": 230.5,
+          "close": 255.5,
+          "volume": 16471616,
+          "turnover": 16311
+        }
+      ]
+    },
+    "2345": {
+      "prices": [
+        {
+          "date": "2026-12-31",
+          "open": 1840.0,
+          "high": 1875.0,
+          "low": 1750.0,
+          "close": 1875.0,
+          "volume": 5858243,
+          "turnover": 17664
+        }
+      ]
+    },
+    "4540": {
+      "prices": [
+        {
+          "date": "2026-12-31",
+          "open": 74.2,
+          "high": 81.1,
+          "low": 72.6,
+          "close": 81.1,
+          "volume": 31825276,
+          "turnover": 24051
+        }
+      ]
+    },
+    "7765": {
+      "prices": [
+        {
+          "date": "2026-12-31",
+          "open": 820.0,
+          "high": 854.0,
+          "low": 820.0,
+          "close": 854.0,
+          "volume": 1994296,
+          "turnover": 6305
+        }
+      ]
+    },
+    "3596": {
+      "prices": [
+        {
+          "date": "2026-12-31",
+          "open": 201.0,
+          "high": 226.0,
+          "low": 201.0,
+          "close": 226.0,
+          "volume": 11155350,
+          "turnover": 8660
+        }
+      ]
+    },
+    "2471": {
+      "prices": [
+        {
+          "date": "2026-12-31",
+          "open": 104.0,
+          "high": 110.5,
+          "low": 103.5,
+          "close": 110.5,
+          "volume": 13056978,
+          "turnover": 7803
+        }
+      ]
+    },
+    "6285": {
+      "prices": [
+        {
+          "date": "2026-12-31",
+          "open": 266.5,
+          "high": 295.0,
+          "low": 263.0,
+          "close": 288.0,
+          "volume": 44209600,
+          "turnover": 44710
+        }
+      ]
+    },
+    "6416": {
+      "prices": [
+        {
+          "date": "2026-12-31",
+          "open": 220.0,
+          "high": 235.0,
+          "low": 219.0,
+          "close": 227.0,
+          "volume": 21285927,
+          "turnover": 21287
+        }
+      ]
+    }
+  }
+}

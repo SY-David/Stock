@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "last_attempt_at": "2026-12-31T15:23:54",
-  "snapshot_generated_at": "2026-12-31T15:27:54",
+  "last_attempt_at": "2027-01-01T15:53:16",
+  "snapshot_generated_at": "2027-01-01T15:57:09",
   "snapshot_path": "/home/runner/work/Stock/Stock/data/site_snapshot.json",
   "message": "快照更新成功",
   "error": null
